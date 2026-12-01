@@ -106,6 +106,7 @@ leetcode-problems-solution
 | [0012-integer-to-roman](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0013-roman-to-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0172-factorial-trailing-zeroes) |
+| [0263-ugly-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0292-nim-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0415-add-strings) |
