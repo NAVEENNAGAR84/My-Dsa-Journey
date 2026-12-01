@@ -122,6 +122,7 @@ leetcode-problems-solution
 | [0892-surface-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0892-surface-area-of-3d-shapes) |
 | [0989-add-to-array-form-of-integer](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0989-add-to-array-form-of-integer) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -373,6 +374,7 @@ leetcode-problems-solution
 | [0532-k-diff-pairs-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0713-subarray-product-less-than-k) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Stack
 |  |
@@ -560,10 +562,12 @@ leetcode-problems-solution
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Binary Search Tree
 |  |
@@ -603,10 +607,12 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -729,4 +735,12 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0743-network-delay-time) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
