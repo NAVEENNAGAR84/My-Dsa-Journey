@@ -107,6 +107,7 @@ leetcode-problems-solution
 | [0013-roman-to-integer](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0013-roman-to-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0292-nim-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0415-add-strings) |
@@ -266,6 +267,7 @@ leetcode-problems-solution
 | [0217-contains-duplicate](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0229-majority-element-ii) |
+| [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -333,6 +335,7 @@ leetcode-problems-solution
 | [0119-pascals-triangle-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
@@ -682,6 +685,7 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0692-top-k-frequent-words) |
 | [0743-network-delay-time](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0743-network-delay-time) |
