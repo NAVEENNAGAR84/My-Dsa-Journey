@@ -110,6 +110,7 @@ leetcode-problems-solution
 | ------- |
 | [0012-integer-to-roman](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0029-divide-two-integers) |
 | [0172-factorial-trailing-zeroes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
@@ -313,6 +314,7 @@ leetcode-problems-solution
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0029-divide-two-integers) |
 | [0137-single-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0191-number-of-1-bits) |
