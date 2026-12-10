@@ -234,6 +234,7 @@ leetcode-problems-solution
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2404-most-frequent-even-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2404-most-frequent-even-element) |
@@ -309,6 +310,7 @@ leetcode-problems-solution
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2404-most-frequent-even-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2404-most-frequent-even-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -584,6 +586,7 @@ leetcode-problems-solution
 | ------- |
 | [0415-add-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0415-add-strings) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Combinatorics
 |  |
