@@ -23,6 +23,7 @@ leetcode-problems-solution
 | [0942-di-string-match](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0942-di-string-match) |
 | [0986-interval-list-intersections](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0986-interval-list-intersections) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -64,6 +65,7 @@ leetcode-problems-solution
 | [3146-permutation-difference-between-two-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
