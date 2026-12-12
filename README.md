@@ -136,6 +136,7 @@ leetcode-problems-solution
 | [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Brainteaser
@@ -246,6 +247,7 @@ leetcode-problems-solution
 | [2574-left-and-right-sum-differences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2615-sum-of-distances](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2615-sum-of-distances) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3903-smallest-stable-index-i) |
@@ -275,6 +277,7 @@ leetcode-problems-solution
 | [1202-smallest-string-with-swaps](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -373,6 +376,7 @@ leetcode-problems-solution
 | [0860-lemonade-change](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0942-di-string-match) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
 | ------- |
