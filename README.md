@@ -64,6 +64,7 @@ leetcode-problems-solution
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
+| [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3884-first-matching-character-from-both-ends) |
@@ -246,6 +247,7 @@ leetcode-problems-solution
 | [2295-replace-elements-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
 | [2404-most-frequent-even-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2404-most-frequent-even-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2574-left-and-right-sum-differences) |
@@ -358,6 +360,7 @@ leetcode-problems-solution
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2256-minimum-average-difference) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
 | [2574-left-and-right-sum-differences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2615-sum-of-distances](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2615-sum-of-distances) |
 | [3903-smallest-stable-index-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3903-smallest-stable-index-i) |
