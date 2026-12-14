@@ -238,6 +238,7 @@ leetcode-problems-solution
 | [1436-destination-city](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1436-destination-city) |
 | [1991-find-the-middle-index-in-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -374,6 +375,7 @@ leetcode-problems-solution
 | [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0392-is-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -402,6 +404,7 @@ leetcode-problems-solution
 | [0883-projection-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0892-surface-area-of-3d-shapes) |
 | [0994-rotting-oranges](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0994-rotting-oranges) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
 | ------- |
