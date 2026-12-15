@@ -237,6 +237,7 @@ leetcode-problems-solution
 | [1232-check-if-it-is-a-straight-line](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1436-destination-city](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1436-destination-city) |
 | [1991-find-the-middle-index-in-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1991-find-the-middle-index-in-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
@@ -404,6 +405,7 @@ leetcode-problems-solution
 | [0883-projection-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0892-surface-area-of-3d-shapes) |
 | [0994-rotting-oranges](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0994-rotting-oranges) |
+| [1992-find-all-groups-of-farmland](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
@@ -526,6 +528,7 @@ leetcode-problems-solution
 | [1202-smallest-string-with-swaps](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -600,6 +603,7 @@ leetcode-problems-solution
 | [1202-smallest-string-with-swaps](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Simulation
 |  |
