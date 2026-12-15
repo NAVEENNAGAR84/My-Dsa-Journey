@@ -6,7 +6,7 @@ public:
         int col=grid[0].size();
         if(i<0 || i>=row || j<0 ||j>=col || grid[i][j]=='0')
             return ;
-
+        
         grid[i][j] ='0';
         int dr[]={-1,1,0,0};
         int dc[]={ 0,0,1,-1}; 
@@ -17,7 +17,7 @@ public:
 
             dfs(grid,newrow,newcol);
         }
-        return ;
+    
     }
     int numIslands(vector<vector<char>>& grid) {
         int row=grid.size();
@@ -31,6 +31,7 @@ public:
                 {
                     islands++;
                     dfs(grid,i,j);
+
                 }
             }
         }
