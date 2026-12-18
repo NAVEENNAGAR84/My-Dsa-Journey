@@ -258,6 +258,7 @@ leetcode-problems-solution
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -294,6 +295,7 @@ leetcode-problems-solution
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -375,6 +377,7 @@ leetcode-problems-solution
 | [2574-left-and-right-sum-differences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2615-sum-of-distances](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2615-sum-of-distances) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
 | [3903-smallest-stable-index-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3903-smallest-stable-index-i) |
@@ -433,6 +436,7 @@ leetcode-problems-solution
 | [1201-ugly-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1201-ugly-number-iii) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
 ## Stack
 |  |
@@ -702,6 +706,7 @@ leetcode-problems-solution
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
