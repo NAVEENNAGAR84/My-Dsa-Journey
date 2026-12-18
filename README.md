@@ -255,6 +255,7 @@ leetcode-problems-solution
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2615-sum-of-distances](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2615-sum-of-distances) |
+| [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
@@ -291,6 +292,7 @@ leetcode-problems-solution
 | [1202-smallest-string-with-swaps](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
+| [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -837,5 +839,6 @@ leetcode-problems-solution
 ## Enumeration
 |  |
 | ------- |
+| [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
