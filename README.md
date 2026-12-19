@@ -66,6 +66,7 @@ leetcode-problems-solution
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
@@ -81,6 +82,7 @@ leetcode-problems-solution
 | [0572-subtree-of-another-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0572-subtree-of-another-tree) |
 | [0686-repeated-string-match](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1392-longest-happy-prefix) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
@@ -247,6 +249,7 @@ leetcode-problems-solution
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
