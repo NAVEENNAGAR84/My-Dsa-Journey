@@ -252,6 +252,7 @@ leetcode-problems-solution
 | [2016-maximum-difference-between-increasing-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -461,6 +462,7 @@ leetcode-problems-solution
 | [0232-implement-queue-using-stacks](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
@@ -473,6 +475,7 @@ leetcode-problems-solution
 | ------- |
 | [0901-online-stock-span](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Data Stream
 |  |
 | ------- |
