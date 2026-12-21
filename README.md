@@ -66,6 +66,7 @@ leetcode-problems-solution
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -406,6 +407,7 @@ leetcode-problems-solution
 | [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0392-is-subsequence) |
 | [0907-sum-of-subarray-minimums](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0907-sum-of-subarray-minimums) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
