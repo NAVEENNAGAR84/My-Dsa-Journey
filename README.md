@@ -74,6 +74,7 @@ leetcode-problems-solution
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3146-permutation-difference-between-two-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3983-subsequence-after-one-replacement) |
@@ -311,6 +312,7 @@ leetcode-problems-solution
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -358,6 +360,7 @@ leetcode-problems-solution
 | [2615-sum-of-distances](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2615-sum-of-distances) |
 | [3146-permutation-difference-between-two-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -421,6 +424,7 @@ leetcode-problems-solution
 | [0860-lemonade-change](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0942-di-string-match) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
@@ -688,6 +692,7 @@ leetcode-problems-solution
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
 | [2404-most-frequent-even-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2404-most-frequent-even-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Lifting
 |  |
 | ------- |
