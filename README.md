@@ -202,6 +202,7 @@ leetcode-problems-solution
 | [0229-majority-element-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0229-majority-element-ii) |
 | [0260-single-number-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0260-single-number-iii) |
 | [0303-range-sum-query-immutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
 | [0347-top-k-frequent-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -478,6 +479,7 @@ leetcode-problems-solution
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
 | [0901-online-stock-span](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -745,6 +747,7 @@ leetcode-problems-solution
 | [0190-reverse-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0215-kth-largest-element-in-an-array) |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
 | [0347-top-k-frequent-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0347-top-k-frequent-elements) |
 ## Union-Find
 |  |
@@ -874,4 +877,16 @@ leetcode-problems-solution
 | ------- |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
