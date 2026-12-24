@@ -135,6 +135,7 @@ leetcode-problems-solution
 | [0263-ugly-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0319-bulb-switcher) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -158,6 +159,7 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
