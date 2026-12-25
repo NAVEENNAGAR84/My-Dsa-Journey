@@ -130,6 +130,7 @@ leetcode-problems-solution
 | [0012-integer-to-roman](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0029-divide-two-integers) |
+| [0070-climbing-stairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0089-gray-code) |
 | [0172-factorial-trailing-zeroes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0263-ugly-number) |
@@ -413,6 +414,7 @@ leetcode-problems-solution
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -910,5 +912,6 @@ leetcode-problems-solution
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
