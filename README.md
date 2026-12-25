@@ -282,6 +282,7 @@ leetcode-problems-solution
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -405,6 +406,7 @@ leetcode-problems-solution
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3903-smallest-stable-index-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3903-smallest-stable-index-i) |
 ## Dynamic Programming
 |  |
@@ -756,6 +758,7 @@ leetcode-problems-solution
 | [0215-kth-largest-element-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0307-range-sum-query-mutable](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0307-range-sum-query-mutable) |
 | [0347-top-k-frequent-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0347-top-k-frequent-elements) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Union-Find
 |  |
 | ------- |
