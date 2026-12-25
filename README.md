@@ -144,6 +144,7 @@ leetcode-problems-solution
 | [0509-fibonacci-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0883-projection-area-of-3d-shapes) |
@@ -381,6 +382,7 @@ leetcode-problems-solution
 | [0405-convert-a-number-to-hexadecimal](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0693-binary-number-with-alternating-bits) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Prefix Sum
@@ -574,6 +576,7 @@ leetcode-problems-solution
 | [0572-subtree-of-another-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0743-network-delay-time) |
@@ -648,6 +651,7 @@ leetcode-problems-solution
 | [0530-minimum-absolute-difference-in-bst](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0743-network-delay-time) |
