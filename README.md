@@ -255,6 +255,7 @@ leetcode-problems-solution
 | [1207-unique-number-of-occurrences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1436-destination-city](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1436-destination-city) |
+| [1674-minimum-moves-to-make-array-complementary](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1992-find-all-groups-of-farmland) |
@@ -360,6 +361,7 @@ leetcode-problems-solution
 | [1202-smallest-string-with-swaps](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1207-unique-number-of-occurrences) |
 | [1436-destination-city](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1436-destination-city) |
+| [1674-minimum-moves-to-make-array-complementary](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2248-intersection-of-multiple-arrays) |
@@ -400,6 +402,7 @@ leetcode-problems-solution
 | [0724-find-pivot-index](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0724-find-pivot-index) |
 | [0848-shifting-letters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0848-shifting-letters) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1674-minimum-moves-to-make-array-complementary](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1991-find-the-middle-index-in-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1991-find-the-middle-index-in-array) |
 | [2121-intervals-between-identical-elements](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2256-minimum-average-difference) |
