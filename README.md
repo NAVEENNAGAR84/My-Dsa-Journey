@@ -288,6 +288,7 @@ leetcode-problems-solution
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3903-smallest-stable-index-i) |
@@ -322,6 +323,7 @@ leetcode-problems-solution
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -370,6 +372,7 @@ leetcode-problems-solution
 | [3146-permutation-difference-between-two-strings](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3146-permutation-difference-between-two-strings) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -675,6 +678,7 @@ leetcode-problems-solution
 | [2221-find-triangular-sum-of-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
