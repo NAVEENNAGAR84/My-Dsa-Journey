@@ -4,10 +4,7 @@ public:
        vector<bool>freq(101,false);
        for(auto x:bulbs)
        {
-          if(freq[x]==false)
-            freq[x]=true;
-          else 
-            freq[x]=false;  
+          freq[x]=!freq[x];
        }
        vector<int>res;
        
