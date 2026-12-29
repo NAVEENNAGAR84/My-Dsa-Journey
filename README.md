@@ -288,6 +288,7 @@ leetcode-problems-solution
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3356-zero-array-transformation-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -396,6 +397,7 @@ leetcode-problems-solution
 | [0672-bulb-switcher-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0693-binary-number-with-alternating-bits) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -440,6 +442,7 @@ leetcode-problems-solution
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -813,6 +816,7 @@ leetcode-problems-solution
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -887,6 +891,7 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -929,4 +934,8 @@ leetcode-problems-solution
 | ------- |
 | [0070-climbing-stairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0509-fibonacci-number) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
