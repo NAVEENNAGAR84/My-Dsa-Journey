@@ -825,6 +825,7 @@ leetcode-problems-solution
 | [0785-is-graph-bipartite](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0886-possible-bipartition) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
