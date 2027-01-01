@@ -489,6 +489,7 @@ leetcode-problems-solution
 | ------- |
 | [0035-search-insert-position](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -950,4 +951,8 @@ leetcode-problems-solution
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
