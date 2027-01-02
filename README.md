@@ -75,6 +75,7 @@ leetcode-problems-solution
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2381-shifting-letters-ii) |
@@ -464,6 +465,7 @@ leetcode-problems-solution
 | [0860-lemonade-change](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/0942-di-string-match) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
@@ -926,6 +928,7 @@ leetcode-problems-solution
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NAVEENNAGAR84/My-Dsa-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Indexed Tree
